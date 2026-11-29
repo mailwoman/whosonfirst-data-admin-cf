@@ -9,6 +9,19 @@
     "geom:bbox":"21.68663,4.30455,21.68663,4.30455",
     "geom:latitude":4.30455,
     "geom:longitude":21.68663,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"7731890",
+    "gn:asciiname":"Satema",
+    "gn:country_code":"CF",
+    "gn:dem":388,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":236425,
+    "gn:latitude":4.30455,
+    "gn:longitude":21.68663,
+    "gn:modification_date":"2018-10-05",
+    "gn:name":"Satema",
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759589 (Satema), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 236425: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/236425"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013470,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932398,
     "wof:name":"Satema",
     "wof:parent_id":1108759589,
     "wof:placetype":"locality",

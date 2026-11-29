@@ -9,6 +9,19 @@
     "geom:bbox":"18.72124,7.40957,18.72124,7.40957",
     "geom:latitude":7.40957,
     "geom:longitude":18.72124,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"9143478",
+    "gn:asciiname":"Ouaki II",
+    "gn:country_code":"CF",
+    "gn:dem":399,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408038,
+    "gn:latitude":7.40957,
+    "gn:longitude":18.72124,
+    "gn:modification_date":"2025-08-13",
+    "gn:name":"Ouaki II",
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759675 (Kabo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408038: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408038"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013478,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932398,
     "wof:name":"Ouaki II",
     "wof:parent_id":1108759675,
     "wof:placetype":"locality",
