@@ -9,7 +9,20 @@
     "geom:bbox":"14.82799,5.79565,14.82799,5.79565",
     "geom:latitude":5.79565,
     "geom:longitude":14.82799,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"2390511",
+    "gn:asciiname":"Baboua",
+    "gn:country_code":"CF",
+    "gn:dem":968,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2390513,
+    "gn:latitude":5.79565,
+    "gn:longitude":14.82799,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Baboua",
     "gn:population":33739,
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759595 (Baboua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2390513: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2390513"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895013473,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932398,
     "wof:name":"Baboua",
     "wof:parent_id":1108759595,
     "wof:placetype":"locality",

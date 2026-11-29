@@ -9,6 +9,19 @@
     "geom:bbox":"16.05,4.8,16.05,4.8",
     "geom:latitude":4.8,
     "geom:longitude":16.05,
+    "gn:admin1_code":"19",
+    "gn:admin2_code":"2387494",
+    "gn:asciiname":"Carnot",
+    "gn:country_code":"CF",
+    "gn:dem":583,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2387496,
+    "gn:latitude":4.8,
+    "gn:longitude":16.05,
+    "gn:modification_date":"2024-06-03",
+    "gn:name":"Carnot",
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759637 (Carnot), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2387496: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2387496"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895013472,
-    "wof:lastmodified":1795841664,
+    "wof:lastmodified":1795932398,
     "wof:name":"Carnot",
     "wof:parent_id":1108759637,
     "wof:placetype":"locality",

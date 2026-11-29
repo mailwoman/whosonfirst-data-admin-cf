@@ -9,6 +9,18 @@
     "geom:bbox":"16.69971,4.24865,16.69971,4.24865",
     "geom:latitude":4.24865,
     "geom:longitude":16.69971,
+    "gn:admin1_code":"16",
+    "gn:asciiname":"Mambeve",
+    "gn:country_code":"CF",
+    "gn:dem":479,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12144808,
+    "gn:latitude":4.24865,
+    "gn:longitude":16.69971,
+    "gn:modification_date":"2020-06-14",
+    "gn:name":"Mamb\u00e9v\u00e9",
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759679 (Bambio), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12144808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12144808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895013474,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932398,
     "wof:name":"Mamb\u00e9v\u00e9",
     "wof:parent_id":1108759679,
     "wof:placetype":"locality",

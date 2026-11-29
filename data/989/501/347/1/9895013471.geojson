@@ -9,7 +9,20 @@
     "geom:bbox":"19.07922,6.32229,19.07922,6.32229",
     "geom:latitude":6.32229,
     "geom:longitude":19.07922,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"9143484",
+    "gn:asciiname":"Dekoa",
+    "gn:country_code":"CF",
+    "gn:dem":546,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2387319,
+    "gn:latitude":6.32229,
+    "gn:longitude":19.07922,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Dekoa",
     "gn:population":19639,
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108759719 (Dekoa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2387319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2387319"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895013471,
-    "wof:lastmodified":1795735207,
+    "wof:lastmodified":1795932398,
     "wof:name":"Dekoa",
     "wof:parent_id":1108759719,
     "wof:placetype":"locality",
