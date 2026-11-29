@@ -9,7 +9,19 @@
     "geom:bbox":"17.409102,5.560376,19.075819,8.57393",
     "geom:latitude":7.029205,
     "geom:longitude":18.271203,
+    "gn:admin1_code":"20",
+    "gn:asciiname":"Ouham-Fafa",
+    "gn:country_code":"CF",
+    "gn:dem":378,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12902746,
+    "gn:latitude":7.27678,
+    "gn:longitude":18.2469,
+    "gn:modification_date":"2024-06-03",
+    "gn:name":"Ouham-Fafa",
     "gn:population":225479,
+    "gn:timezone":"Africa/Bangui",
     "iso:country":"CF",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The union of the Who's On First county records Kabo (1108759675), Batangafo (1108759693), Bouca (1108759695). Each sub-prefecture record is assigned to the prefecture that GeoNames files the populated places inside its boundary under, counted on 2026-11-28. For each of the 20 records, at least 96 percent of those places are under one prefecture.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12902746: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12902746"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895094831,
-    "wof:lastmodified":1795841664,
+    "wof:lastmodified":1795932398,
     "wof:name":"Ouham-Fafa",
     "wof:parent_id":85632391,
     "wof:placetype":"region",
